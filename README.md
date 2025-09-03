@@ -1,5 +1,6 @@
 ## 이미지에서 문자 추출(OCR)하여 한국어로 번역하기
 - **목표**: OCR 작동, 자동 번역 기능
+- **개발 환경**: python 3.10.7, visual studio code
 - **사용 라이브러리**: PaddleOCR, OpenCV, gradio, transformers
 - **사용 모델**: paddleOCR, NLLB-200-3.3B
 - **주요 동작**:
